@@ -11,6 +11,20 @@ recognises as a standard controller, feed it press/release commands from a
 FIFO, and observe the application through its logs and window captures —
 no physical pad and no X11 input injection into the app's window needed.
 
+## Part of the Luanti gamepad solution
+
+One of three repos that together add gamepad menu navigation and local
+two-player hotseat to Luanti:
+
+- **luanti-engine** (branch `gamepad-menu-nav`) — the patched engine:
+  FocusNavigator gamepad menu navigation plus `gamepad_unfocused_input`
+  (pads keep working while their window is unfocused). See its
+  `doc/gamepad-menu-nav.md`.
+- **padpuppet** (this repo) — the virtual-gamepad test harness used to
+  develop and verify that navigation without a human at the keyboard.
+- **luanti-hotseat** — the two-player hotseat orchestrator for one machine
+  (one dedicated server, two clients with hard-isolated gamepads).
+
 ## Components
 
 ### `src/` — C tools
