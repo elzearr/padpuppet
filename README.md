@@ -25,6 +25,11 @@ two-player hotseat to Luanti:
 - **luanti-hotseat** — the two-player hotseat orchestrator for one machine
   (one dedicated server, two clients with hard-isolated gamepads).
 
+All three are built and verified in one pass by **`install.sh`** (lives in the
+`luanti-hotseat` repo): a one-shot installer/TUI that compiles the engine, the
+input shim, and this harness, then runs the engine unit tests, the
+focusnavigator suite, and a vpad lifecycle smoke. See `luanti-hotseat/install.sh`.
+
 ## Components
 
 ### `src/` — C tools
