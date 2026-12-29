@@ -1,3 +1,4 @@
 bin/
 *.o
-*.ppm
+*.ppm__pycache__/
+*.pyc
